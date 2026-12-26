@@ -3,7 +3,7 @@
 
 package:
   name: r-adegenet
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ec8add4d72caa04865605db6d3734db0760805187c7073033bc4e648b6cf6271
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
